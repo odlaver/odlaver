@@ -1,6 +1,6 @@
 # Hi, I'm Revaldo
 
-*Bisa banyak hal, kalau gabisa, dibisain..*
+*Can do anything, i guess.*
 
 An Information Systems student at Universitas Lampung who just likes to try new things, and usually ends up building something out of them. I enjoy taking an idea from a rough sketch to something people can actually use.
 
@@ -23,7 +23,7 @@ Projects, experience, and everything else live on my **[portfolio →](https://o
 
 **Data** &nbsp; `MySQL` `PostgreSQL` `Supabase`
 
-**Tools** &nbsp; `Git` `Vercel` `Chat GPT` `Claude` `Gemini`
+**Tools** &nbsp; `Git` `Vercel` `Chat GPT/Codex` `Claude/Code` `Gemini/Antigravity`
 
 ---
 
