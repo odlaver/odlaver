@@ -4,11 +4,11 @@
 
 An Information Systems student at Universitas Lampung who just likes to try new things, and usually ends up building something out of them. I enjoy taking an idea from a rough sketch to something people can actually use.
 
-Founder and Developer of **[Kulia](https://kulia.live/)**, a reminder app for course assignments and class schedules in the Computer Science department at Universitas Lampung. It sends notifications before deadlines and before classes start, and is used by 322 students across 4 study programs. Checkout **[@kulia.live](https://instagram.com/kulia.live)** on Instagram!
+Founder and Developer of **[Kulia](https://kulia.live/)**, a reminder app for course assignments and class schedules in the Computer Science department at Universitas Lampung. It sends notifications before deadlines and before classes start, and is used by 323 students across 4 study programs. Checkout **[@kulia.live](https://instagram.com/kulia.live)** on Instagram!
 
 Also building:
 
-- **[Tepi](https://github.com/odlaver/tepi)**, a dynamic island for Windows and [Android](https://github.com/odlaver/tepi-android). On the laptop it shows the song that's playing with synced lyrics, AI coding agents asking for permission, class deadlines, and messages at the top of the screen. The phone app pairs with it to pass OTP codes, notifications, and files. Native C#, one exe of about 2.5 MB, downloaded more than 1,700 times on Windows and Android. [Download](https://odlaver.github.io/tepi/)
+- **[Tepi](https://github.com/odlaver/tepi)**, a dynamic island for Windows and [Android](https://github.com/odlaver/tepi-android). On the laptop it shows the song that's playing with synced lyrics, AI coding agents asking for permission, class deadlines, and messages at the top of the screen. The phone app pairs with it to pass OTP codes, notifications, and files. Native C#, one exe of about 2.5 MB, downloaded more than 2,200 times on Windows and Android. [Download](https://odlaver.github.io/tepi/)
 - **[COBIT](https://github.com/odlaver/cobit)**, a 1v1 quiz duel for students: ban and pick courses in a draft, then answer the same questions under a timer. Built with my team in Laravel. [Play](https://cobit.kalri.fun/)
 
 Projects, experience, and everything else live on my **[portfolio →](https://odlaver.github.io/portfolio/)**
