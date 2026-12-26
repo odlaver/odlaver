@@ -8,7 +8,7 @@ Founder and Developer of **[Kulia](https://kulia.live/)**, a reminder app for co
 
 Also building:
 
-- **[Tepi](https://github.com/odlaver/tepi)**, a dynamic island for Windows and [Android](https://github.com/odlaver/tepi-android). On Windows, it sits at the top edge for music and synced lyrics, coding-agent permissions, class deadlines, messages, and timers. On Android, it wraps the front camera for music, calls, notifications, downloads, navigation, timers, and prayer times. The Windows app is native C# in one exe of about 3.3 MB. More than 6,200 combined downloads across both platforms. [Download](https://odlaver.github.io/tepi/)
+- **[Tepi](https://github.com/odlaver/tepi)**, a dynamic island for Windows and [Android](https://github.com/odlaver/tepi-android). On Windows, it sits at the top edge for music and synced lyrics, coding-agent permissions, class deadlines, messages, and timers. On Android, it wraps the front camera for music, calls, notifications, downloads, navigation, timers, and prayer times. The Windows app is native C# in one exe of about 3.3 MB. More than 6,200 combined downloads across both platforms. [Download](https://odlaver.github.io/tepi/), also checkout **[@tepi.app](https://instagram.com/tepi.app)** on Instagram!
 - **[COBIT](https://github.com/odlaver/cobit)**, a 1v1 quiz duel for students: ban and pick courses in a draft, then answer the same questions under a timer. Built with my team in Laravel. [Play](https://cobit.kalri.fun/)
 
 Projects, experience, and everything else live on my **[portfolio →](https://odlaver.github.io/portfolio/)**
